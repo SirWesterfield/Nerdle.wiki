@@ -1,4 +1,4 @@
-Welcome to the Nerdle wiki!
+Welcome to the Nerdle wiki!* 
 TODO:
 1. Create an actual end to the program, at the moment the game does not actually check to see if any end condition has met
 2. Create a way to inform the user that their equation is not valid
