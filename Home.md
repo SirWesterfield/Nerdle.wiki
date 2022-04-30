@@ -8,3 +8,4 @@ Welcome to the Nerdle wiki!
 1.  Fix the character files that are not 13x13, eg. * - / + and =
 2. beautify the draw functions/character files
 3. create a title
+4. clean up and optimize the code
